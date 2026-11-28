@@ -5,7 +5,7 @@
 - Ask me about **Psychology, History, Social Engineering, UI/UX**
 - Fun Fact about Me: I’ve wanted to be a programmer since I was about 3 years old. A few years ago, I exploited people’s psychology and game accounts, it was fun, but it hurt others. Now I want to pursue my long-held dream, and I still hate that woman.
 
-<h3> Hate God Complex Person </h3>
+<h3> Hate Coding </h3>
 
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=JatiDeGo403&theme=omni&hide_border=false&include_all_commits=false&count_private=false)<br/>
